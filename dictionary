@@ -1,0 +1,34 @@
+d = {"name": "Priya", "age": 19, "course": "BSc CS"}
+print("Dictionary:", d)
+print("Name:", d["name"])
+d["city"] = "Coimbatore"
+print("After adding:", d)
+d["age"] = 20
+print("After updating:", d)
+del d["city"]
+print("After deleting:", d)
+print("Keys:", d.keys())
+print("Values:", d.values())
+print("Items:", d.items())
+print("Length:", len(d))
+if "name" in d:
+    print("Name is present")
+else:
+    print("Name is not present")
+
+
+Output
+
+
+Dictionary: {'name': 'Priya', 'age': 19, 'course': 'BSc CS'}
+Name: Priya
+After adding: {'name': 'Priya', 'age': 19, 'course': 'BSc CS', 'city': 'Coimbatore'}
+After updating: {'name': 'Priya', 'age': 20, 'course': 'BSc CS', 'city': 'Coimbatore'}
+After deleting: {'name': 'Priya', 'age': 20, 'course': 'BSc CS'}
+Keys: dict_keys(['name', 'age', 'course'])
+Values: dict_values(['Priya', 20, 'BSc CS'])
+Items: dict_items([('name', 'Priya'), ('age', 20), ('course', 'BSc CS')])
+Length: 3
+Name is present
+
+
