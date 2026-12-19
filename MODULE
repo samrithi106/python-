@@ -1,0 +1,102 @@
+books = ["Python", "Java", "C", "C++"]
+issued_books = []
+
+def display_books():
+    print("\nAvailable Books:")
+    for book in books:
+        print(book)
+
+def issue_book():
+    name = input("Enter student name: ")
+    book = input("Enter book name: ")
+
+    if book in books:
+        books.remove(book)
+        issued_books.append(book)
+        print(book, "issued successfully to", name)
+    else:
+        print("Book is not available")
+
+def return_book():
+    book = input("Enter book name to return: ")
+
+    if book in issued_books:
+        issued_books.remove(book)
+        books.append(book)
+        print(book, "returned successfully")
+    else:
+        print("Invalid book return")
+
+
+while True:
+    print("\n===== LIBRARY MANAGEMENT SYSTEM =====")
+    print("1. Display Books")
+    print("2. Issue Book")
+    print("3. Return Book")
+    print("4. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        display_books()
+
+    elif choice == 2:
+        issue_book()
+
+    elif choice == 3:
+        return_book()
+
+    elif choice == 4:
+        print("Thank you for visiting!")
+        break
+
+    else:
+        print("Invalid choice! Try again.")
+
+
+        
+  OUTPUT
+
+
+  ===== LIBRARY MANAGEMENT SYSTEM =====
+1. Display Books
+2. Issue Book
+3. Return Book
+4. Exit
+Enter your choice: 1
+
+Available Books:
+Python
+Java
+C
+C++
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Display Books
+2. Issue Book
+3. Return Book
+4. Exit
+Enter your choice: 2
+Enter student name: sam
+Enter book name: gaint
+Book is not available
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Display Books
+2. Issue Book
+3. Return Book
+4. Exit
+Enter your choice: 3
+Enter book name to return: gaint
+Invalid book return
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Display Books
+2. Issue Book
+3. Return Book
+4. Exit
+Enter your choice: 4
+Thank you for visiting!
+
+
+  
